@@ -392,35 +392,34 @@ a:focus-visible, button:focus-visible{
    Team
    ========================================================= */
 .team{ background: var(--cream-dim); padding: var(--section-pad) 24px; }
-.team-inner{
+
+.team-grid{
   max-width: var(--container);
   margin: 0 auto;
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 64px;
-  align-items: start;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 40px 28px;
 }
-.team-text h2{ font-size: clamp(26px, 3.2vw, 34px); margin-bottom: 18px; }
-.team-text p{ color: var(--slate); max-width: 46ch; }
-.team-text strong{ color: var(--navy); }
+.team-card img{
+  width: 100%;
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 18px;
+  box-shadow: 0 20px 40px -24px rgba(6,4,58,.35);
+}
+.team-card h3{ font-size: 19px; margin-bottom: 4px; }
+.team-role{ color: var(--ember); font-weight: 600; font-size: 14px; margin: 0 0 4px; }
+.team-cred{ color: var(--slate); font-size: 13px; margin: 0; }
 
-.credential-list{
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 14px 28px;
-}
-.credential-list li{
-  font-family: var(--font-mono);
-  font-size: 14px;
-  color: var(--navy);
-  padding-left: 20px;
-  position: relative;
-  border-bottom: 1px dashed rgba(11,10,92,.2);
-  padding-bottom: 14px;
-}
-.credential-list li::before{
-  content:''; position: absolute; left: 0; top: 6px;
-  width: 7px; height: 7px; background: var(--ember);
+.team-network{
+  max-width: var(--container);
+  margin: 48px auto 0;
+  padding-top: 32px;
+  border-top: 1px solid rgba(11,10,92,.12);
+  color: var(--slate);
+  font-size: 15px;
+  max-width: 70ch;
 }
 
 /* =========================================================
@@ -572,8 +571,7 @@ a:focus-visible, button:focus-visible{
 
   .client-grid{ grid-template-columns: repeat(2, 1fr); }
 
-  .team-inner{ grid-template-columns: 1fr; }
-  .credential-list{ grid-template-columns: repeat(2, 1fr); }
+  .team-grid{ grid-template-columns: repeat(2, 1fr); }
 
   .process-list{ grid-template-columns: repeat(2, 1fr); gap: 32px; }
 
@@ -608,7 +606,7 @@ a:focus-visible, button:focus-visible{
 @media (max-width: 600px){
   .hero{ padding: 48px 20px 64px; }
   .process-list{ grid-template-columns: 1fr; }
-  .credential-list{ grid-template-columns: 1fr; }
+  .team-grid{ grid-template-columns: repeat(2, 1fr); gap: 28px 16px; }
   .client-grid{ grid-template-columns: 1fr; }
   .legal-band{ padding: 56px 20px; }
   .contact-buttons .btn{ width: 100%; justify-content: center; }
