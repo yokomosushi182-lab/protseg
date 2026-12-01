@@ -146,7 +146,7 @@ a:focus-visible, button:focus-visible{
   gap: 24px;
 }
 .brand{ display: flex; align-items: center; gap: 10px; flex: none; }
-.brand-mark{ width: 42px; height: 42px; object-fit: contain; }
+.brand-mark{ width: 54px; height: 54px; object-fit: contain; }
 .brand-text{ display: flex; flex-direction: column; line-height: 1.1; }
 .brand-text strong{ font-family: var(--font-display); font-weight: 400; font-size: 18px; color: var(--navy); letter-spacing: 0.02em; }
 .brand-text small{ font-family: var(--font-mono); font-size: 10.5px; color: var(--slate); letter-spacing: 0.04em; text-transform: uppercase; }
