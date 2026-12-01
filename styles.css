@@ -181,6 +181,10 @@ a:focus-visible, button:focus-visible{
 /* =========================================================
    Hero — split panel: solid navy text panel + large real photo,
    edge to edge. No floating card, no decorative frame.
+
+   Signature shape: the concentric rings from PROTSEG's own logo
+   (gear + target), echoed once, huge and faint, bleeding off the
+   panel corner. Real brand geometry, not a generic flourish.
    ========================================================= */
 .hero{
   display: grid;
@@ -188,12 +192,30 @@ a:focus-visible, button:focus-visible{
   min-height: 92vh;
 }
 .hero-panel{
+  position: relative;
+  overflow: hidden;
   background: var(--navy);
   color: var(--white);
   display: flex;
   flex-direction: column;
   justify-content: center;
   padding: 64px clamp(32px, 4.5vw, 72px);
+}
+.hero-panel > *:not(.hero-rings){ position: relative; z-index: 1; }
+.hero-rings{
+  position: absolute;
+  left: -220px; bottom: -220px;
+  width: 560px; height: 560px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(214,167,74,.32);
+  pointer-events: none;
+}
+.hero-rings::before{
+  content: '';
+  position: absolute;
+  inset: 70px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(214,167,74,.32);
 }
 .hero-panel h1{
   color: var(--white);
