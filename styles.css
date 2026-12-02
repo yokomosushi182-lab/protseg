@@ -437,6 +437,15 @@ a:focus-visible, button:focus-visible{
    ========================================================= */
 .team{ background: var(--cream-dim); padding: var(--section-pad) 24px; }
 
+.team-group-photo{
+  max-width: var(--container);
+  margin: 0 auto 56px;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 30px 60px -30px rgba(6,4,58,.35);
+}
+.team-group-photo img{ width: 100%; display: block; }
+
 .team-grid{
   max-width: var(--container);
   margin: 0 auto;
