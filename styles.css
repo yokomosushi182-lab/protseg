@@ -260,7 +260,7 @@ a:focus-visible, button:focus-visible{
 }
 
 .hero-photo{ position: relative; overflow: hidden; }
-.hero-photo img{ width: 100%; height: 100%; object-fit: cover; display: block; }
+.hero-photo img{ width: 100%; height: 100%; object-fit: cover; object-position: left center; display: block; }
 .hero-photo-caption{
   position: absolute;
   left: 24px; bottom: 24px;
