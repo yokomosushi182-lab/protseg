@@ -275,6 +275,55 @@ a:focus-visible, button:focus-visible{
 }
 
 /* =========================================================
+   Logo banner — real client logos where we have them,
+   a clean text wordmark where we don't.
+   ========================================================= */
+.logo-banner{
+  background: var(--white);
+  padding: 40px 24px 48px;
+  border-bottom: 1px solid rgba(11,10,92,.08);
+}
+.logo-banner-label{
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--slate);
+  margin: 0 0 28px;
+}
+.logo-strip{
+  max-width: var(--container);
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 28px 44px;
+}
+.logo-strip li{ display: flex; align-items: center; justify-content: center; }
+.logo-strip img{
+  height: 34px;
+  width: auto;
+  max-width: 130px;
+  object-fit: contain;
+  filter: grayscale(100%);
+  opacity: .62;
+  transition: filter .2s ease, opacity .2s ease;
+}
+.logo-strip img:hover{ filter: none; opacity: 1; }
+.text-logo{
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--navy);
+  opacity: .5;
+  text-align: center;
+  transition: opacity .2s ease;
+}
+.text-logo:hover{ opacity: .85; }
+
+/* =========================================================
    Legal band
    ========================================================= */
 .legal-band{
