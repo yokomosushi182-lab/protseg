@@ -224,11 +224,7 @@ a:focus-visible, button:focus-visible{
   margin: 0 0 24px;
 }
 .hero h1 .highlight{
-  background: var(--gold-bright);
-  color: var(--navy-deep);
-  padding: 0.04em 0.28em;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
+  color: var(--gold-bright);
 }
 .hero-sub{
   font-size: 17.5px;
